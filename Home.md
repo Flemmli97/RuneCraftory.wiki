@@ -1,1 +1,1 @@
-WIP Wiki
+Install [patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli) for ingame guide
